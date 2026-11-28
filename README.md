@@ -81,12 +81,12 @@ const abdulloh = {
 # 📊 GITHUB STATISTIKALAR
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=yoldashevabdullokh&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=yoldashevabdullokh&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=okendasturchi&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=okendasturchi&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yoldashevabdullokh&theme=github_dark" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=okendasturchi&theme=github_dark" />
 </p>
 
 ---
@@ -94,7 +94,7 @@ const abdulloh = {
 # 📈 KONTIRIBYUTSIYA GRAFIGI
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yoldashevabdullokh&theme=tokyo-night" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=okendasturchi&theme=tokyo-night" />
 </p>
 
 ---
