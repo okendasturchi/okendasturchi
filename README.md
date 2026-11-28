@@ -102,7 +102,7 @@ const abdulloh = {
 # 🏆 YUTUQLAR
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=yoldashevabdullokh&theme=algolia&no-frame=true&row=1" />
+  <img src="https://github-profile-trophy.vercel.app/?username=okendasturchi&theme=algolia&no-frame=true&row=1" />
 </p>
 
 ---
@@ -123,7 +123,7 @@ const abdulloh = {
   <img src="https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram" />
 </a>
 
-<a href="https://instagram.com/yoldashev_abdullokh">
+<a href="https://instagram.com/500ake">
   <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram" />
 </a>
 
@@ -142,7 +142,7 @@ const abdulloh = {
 # 👁 PROFIL KO‘RILISHLARI
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yoldashevabdullokh&label=Profil%20Ko‘rishlar&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=okendasturchi&label=Profil%20Ko‘rishlar&color=0e75b6&style=flat" />
 </p>
 
 ---
