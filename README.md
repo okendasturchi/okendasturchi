@@ -3,13 +3,13 @@
 <h3 align="center">🚀 O‘zbekistonlik Fullstack Dasturchi</h3>
 
 <p align="center">
-  💎 Toza arxitektura • ⚡ Yuqori unumdorlik • 🎨 Premium UI/UX
+  💎 Toza arxitektura • ⚡ Yuqori unumdorlik • 🎨 Premium UI/UX • 🛡 Xavfsizlik
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Fullstack+Dasturchi;React+%2F+Node.js+Mutaxassis;UI%2FUX+Perfeksionist;Clean+Architecture+Yaratuvchi;Doim+Yangi+Texnologiyalarni+O'rganaman" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Fullstack+Dasturchi;React+%2F+Node.js+Mutaxassis;AI+Vositalari+bilan+Ishlayman;Backend+va+Kiberxavfsizlikni+O'rganaman;UI%2FUX+Perfeksionist;Clean+Architecture+Yaratuvchi" />
 </p>
 
 ---
@@ -32,7 +32,11 @@
 
 🎯 Yuqori unumdorlikka e’tibor
 
-🧠 AI vositalari bilan ishlash tajribasi
+🤖 Ko‘plab AI vositalari bilan kundalik ishlayman: Claude, ChatGPT, Gemini, DeepSeek, OpenCode va boshqalar
+
+⚙️ Backendni chuqurroq o‘rganmoqdaman
+
+🛡 Kiberxavfsizlikni o‘rganmoqdaman
 
 🔥 Har kuni yangi bilimlar
 
@@ -47,10 +51,11 @@ const abdulloh = {
   davlat: "O‘zbekiston",
   tajriba: "1+ yil",
   loyihalar: "30+",
-  yo‘nalish: "Kengaytiriladigan va tezkor tizimlar",
+  yonalish: "Kengaytiriladigan va tezkor tizimlar",
   stack: ["React", "Node.js", "TypeScript", "MongoDB", "TailwindCSS"],
-  qiziqishlar: ["UI/UX", "Toza kod", "AI vositalar"],
-  hozir_o‘rganmoqda: "System Design va Advanced Backend"
+  ai_vositalar: ["Claude", "ChatGPT", "Gemini", "DeepSeek", "OpenCode"],
+  qiziqishlar: ["UI/UX", "Toza kod", "AI vositalar", "Kiberxavfsizlik"],
+  hozir_organmoqda: ["Advanced Backend", "System Design", "Kiberxavfsizlik"]
 };
 ```
 
@@ -70,6 +75,22 @@ const abdulloh = {
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" />
 </p>
 
+## 🤖 AI vositalari
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/okendasturchi/okendasturchi/main/ai-tools.svg" alt="AI vositalari" />
+</p>
+
+<p align="center">
+  <sub>ChatGPT • Claude • Gemini • DeepSeek • Grok • Perplexity • GitHub Copilot • Cursor<br/>
+  Qwen • Mistral • Kimi • Meta AI • Ollama • Hugging Face • Antigravity • OpenCode<br/>
+  Windsurf • Lovable • NotebookLM • Manus • v0 • Replit • Cline • OpenRouter</sub>
+</p>
+
+<p align="center">
+  Promptlash • AI bilan kod yozish va review • Agentlar bilan ishlash • Avtomatlashtirish
+</p>
+
 ## 🛠 Vositalar
 
 <p align="center">
@@ -78,11 +99,45 @@ const abdulloh = {
 
 ---
 
+# 🎯 HOZIR O‘RGANMOQDA
+
+## ⚙️ Advanced Backend
+
+- 🔐 Autentifikatsiya va avtorizatsiya (JWT, sessiyalar, rollar)
+- 🗄 Ma’lumotlar bazasi dizayni va optimizatsiya
+- 🧱 API dizayn, validatsiya va xatolarni boshqarish
+- 📐 System Design va kengaytiriladigan arxitektura
+
+## 🛡 Kiberxavfsizlik
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OWASP_Top_10-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Web_Security-0E75B6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Network_Basics-2E7D32?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Secure_Coding-B71C1C?style=for-the-badge" />
+</p>
+
+- Xavfsiz kod yozish va keng tarqalgan zaifliklarni tushunish
+- Fishing va zararli fayllardan himoyalanish yo‘llari
+
+---
+
+# 📌 LOYIHALAR
+
+<p align="center">
+  <a href="https://github.com/okendasturchi/jonli-profil">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=okendasturchi&repo=jonli-profil&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+
+---
+
 # 📊 GITHUB STATISTIKALAR
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=okendasturchi&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=okendasturchi&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://streak-stats.demolab.com/?user=okendasturchi&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
@@ -110,7 +165,7 @@ const abdulloh = {
 # 🐍 KONTRIBUTSIYA ILON GRAFIGI
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/okendasturchi/okendasturchi/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
 ---
